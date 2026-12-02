@@ -9,4 +9,5 @@ __pycache__/
 *.db-shm
 frontend/node_modules/
 frontend/dist/
+.vercel/
 .DS_Store
